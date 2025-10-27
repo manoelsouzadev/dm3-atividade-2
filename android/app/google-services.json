@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "436977498465",
+    "project_id": "dm3-atividade-2",
+    "storage_bucket": "dm3-atividade-2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:436977498465:android:6de5bb496811d95d2b6d20",
+        "android_client_info": {
+          "package_name": "com.example.dm3_atividade_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpckYhhbALNzGdOAADRrSFrAaUwKQ_70o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
